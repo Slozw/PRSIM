@@ -1,0 +1,11 @@
+[build]
+  command = "bun install && bun run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Note: when this site builds on Netlify (NETLIFY=1 is set automatically),
+# Nitro automatically uses the "netlify" preset and outputs serverless
+# functions to .netlify/functions-internal/. Netlify auto-detects and
+# deploys those functions. Page routes are SSR-rendered by the function.
